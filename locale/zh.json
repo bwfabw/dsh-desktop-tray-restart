@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "托盘重启（Desktop 0.3.0-rc.3）",
+    "description": "为 DeepSeek Harness 桌面端 Windows 托盘菜单增加“重启 DeepSeek Harness”。点击后先检查任务并走正常清理流程，再重新启动应用；应用更新覆盖托盘代码后会自动重打补丁。仅适配桌面端 0.3.0-rc.3。"
+  }
+}
