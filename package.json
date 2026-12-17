@@ -1,0 +1,54 @@
+{
+  "name": "dsh-desktop-tray-restart",
+  "version": "0.1.0",
+  "description": "Adds a localized “Restart DeepSeek Harness” item to the Windows system-tray menu of DeepSeek Harness Desktop 0.3.0-rc.3 and re-applies the version-pinned patch after the app restores app.asar.",
+  "type": "module",
+  "main": "index.js",
+  "license": "MIT",
+  "author": "bwfabw",
+  "icon": "icon.svg",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "restart",
+    "tray",
+    "windows",
+    "desktop"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "lib",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE",
+    "locale",
+    "icon.svg"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "node": ">=22",
+    "dsh": ">=0.3.0-rc.3"
+  },
+  "scripts": {
+    "check": "node --check index.js && node --check lib/patcher.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bwfabw/dsh-desktop-tray-restart.git"
+  },
+  "homepage": "https://github.com/bwfabw/dsh-desktop-tray-restart#readme",
+  "bugs": {
+    "url": "https://github.com/bwfabw/dsh-desktop-tray-restart/issues"
+  }
+}
