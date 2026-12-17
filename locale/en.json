@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Tray restart (Desktop 0.3.0-rc.3)",
+    "description": "Adds “Restart DeepSeek Harness” to the Windows system-tray menu of DeepSeek Harness Desktop 0.3.0-rc.3. Restart checks running tasks first, then relaunches after the normal shutdown cleanup; the patch is re-applied if the app restores its tray code. For Desktop 0.3.0-rc.3 only."
+  }
+}
